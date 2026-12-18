@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "ETo-RS-ML: code and data for 'Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration'"
+type: software
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Murphy
+    given-names: Brooke
+    affiliation: "California Polytechnic State University, San Luis Obispo"
+    email: bmurph32@calpoly.edu
+repository-code: "https://github.com/Bam0207/ETo-RS-ML"
+keywords:
+  - reference evapotranspiration
+  - remote sensing
+  - machine learning
+  - CIMIS
+  - empirical Bayesian kriging
+  - California
+references:
+  - type: article
+    title: "Improved remote sensing reference evapotranspiration estimation using simple satellite data and machine learning"
+    authors:
+      - family-names: Liu
+        given-names: D.
+      - family-names: Wang
+        given-names: Z.
+      - family-names: Wang
+        given-names: L.
+      - family-names: Chen
+        given-names: J.
+      - family-names: Li
+        given-names: C.
+      - family-names: Shi
+        given-names: Y.
+    journal: "Science of the Total Environment"
+    volume: 947
+    start: 174480
+    year: 2024
+    doi: "10.1016/j.scitotenv.2024.174480"

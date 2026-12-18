@@ -1,0 +1,39 @@
+# Local settings and credentials (never commit)
+.Renviron
+*.Renviron
+.env
+
+# R and Python session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Icon?
+~$*
+
+# Downloaded basemap tiles (Esri terms: not redistributable)
+cache/
+
+# Inputs you obtain yourself (see data/README.md)
+data/external/
+
+# Model files and restricted formats
+*.RData
+*.rds
+
+# Large outputs that the scripts rebuild from provided inputs
+outputs/1_station_based_eto/1a_cimis_daily_eto/cimis_statewide_pm_eto_reports_combined_raw.csv
+outputs/1_station_based_eto/1a_cimis_daily_eto/cimis_statewide_daily_pm_eto_2014_2024.csv
+outputs/2_rsml_eto/2d_model_check_july_2018/*.tif
+outputs/4_continuous_surface_agreement/4d_4f_interpolation_selection/candidate_rasters/
+outputs/4_continuous_surface_agreement/4g_surface_difference_metrics/difference_tifs/
+outputs/6_net_irrigation_requirement/6a_daily_weather/
+outputs/6_net_irrigation_requirement/6c_almond_net_irrigation/monthly_nir/
+
+# Local setup files (not part of the release)
+_setup/

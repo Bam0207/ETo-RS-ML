@@ -1,0 +1,13 @@
+month,month_name,kc_fereres_puech_1981,kc_sanden_2007,kc_goldhamer_unpublished,kc_girona_2006,source,source_url,scope_note
+1,January,,,,,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"FAO Table 1 does not report almond Kc for this month."
+2,February,,,,,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"FAO Table 1 does not report almond Kc for this month."
+3,March,0.60,0.59,0.20,0.40,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+4,April,0.71,0.78,0.67,0.65,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+5,May,0.84,0.92,0.95,0.80,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+6,June,0.92,1.01,1.09,0.92,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+7,July,0.96,1.08,1.15,0.96,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+8,August,0.96,1.08,1.17,1.05,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+9,September,0.91,1.02,1.12,0.85,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions. Girona value marked with an asterisk in FAO table."
+10,October,0.79,0.89,0.85,0.60,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions."
+11,November,,0.69,,0.40,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"Mature almond; clean-cultivated, weed-free, high-evaporative-demand conditions. Sanden = 0.69; Girona = 0.40; Fereres and Goldhamer values not reported."
+12,December,,,,,FAO Paper 66 Table 1,https://www.fao.org/4/i2800e/i2800e.pdf,"FAO Table 1 does not report almond Kc for this month."

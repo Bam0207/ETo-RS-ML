@@ -1,0 +1,108 @@
+"station_id","station_name_official","city","county","regional_office","connect_date","disconnect_date","is_active","is_eto_station","elevation_ft","ground_cover","cimis_latitude_source","cimis_longitude_source","latitude","longitude"
+"2","FivePoints","Five Points","Fresno","South Central Region Office","6/7/1982","12/31/2050","True","True","285","Grass","36º20'10N / 36.336222","-120º6'46W / -120.112910",36.336222,-120.11291
+"5","Shafter","Shafter","Kern","South Central Region Office","6/1/1982","12/31/2050","True","False","360","Grass","35º31'57N / 35.532556","-119º16'54W / -119.281790",35.532556,-119.28179
+"6","Davis","Davis","Yolo","North Central Region Office","7/17/1982","12/31/2050","True","True","60","Grass","38º32'8N / 38.535694","-121º46'35W / -121.776360",38.535694,-121.77636
+"13","Camino","Placerville","El Dorado","North Central Region Office","10/19/1982","12/31/2050","True","True","2780","Grass","38º45'11N / 38.753136","-120º44'1W / -120.7336",38.753136,-120.7336
+"15","Stratford","Stratford","Kings","South Central Region Office","10/29/1982","12/31/2050","True","True","193","Grass","36º9'29N / 36.157972","-119º51'5W / -119.851430",36.157972,-119.85143
+"35","Bishop","Bishop","Inyo","Southern Region Office","2/4/1983","12/31/2050","True","True","4170","Grass","37º21'31N / 37.358514","-118º24'20W / -118.405530",37.358514,-118.40553
+"39","Parlier","Parlier","Fresno","South Central Region Office","5/23/1983","12/31/2050","True","True","337","Grass","36º35'51N / 36.597444","-119º30'15W / -119.504040",36.597444,-119.50404
+"41","Calipatria/Mulberry","Calipatria","Imperial","Southern Region Office","7/17/1983","12/31/2050","True","True","-110","Grass","33º2'35N / 33.042986","-115º24'57W / -115.415850",33.042986,-115.41585
+"43","McArthur","Glenburn","Shasta","Northern Region Office","10/31/1983","12/31/2050","True","True","3310","Grass","41º3'50N / 41.063767","-121º27'22W / -121.456020",41.063767,-121.45602
+"44","U.C. Riverside","Riverside","Riverside","Southern Region Office","6/2/1985","12/31/2050","True","True","1020","Grass","33º57'54N / 33.964942","-117º20'13W / -117.336980",33.964942,-117.33698
+"47","Brentwood","Brentwood","Contra Costa","North Central Region Office","11/18/1985","12/31/2050","True","True","45","Grass","37º55'42N / 37.928258","-121º39'36W / -121.6599",37.928258,-121.6599
+"52","San Luis Obispo","San Luis Obispo","San Luis Obispo","Southern Region Office","4/2/1986","12/31/2050","True","True","330","Grass","35º18'20N / 35.305442","-120º39'42W / -120.661780",35.305442,-120.66178
+"64","Santa Ynez","Santa Ynez","Santa Barbara","Southern Region Office","11/21/1986","12/31/2050","True","True","490","Grass","34º34'59N / 34.583144","-120º4'45W / -120.079240",34.583144,-120.07924
+"70","Manteca","Manteca","San Joaquin","North Central Region Office","11/12/1987","12/31/2050","True","True","33","Grass","37º50'5N / 37.834822","-121º13'23W / -121.223190",37.834822,-121.22319
+"71","Modesto","Modesto","Stanislaus","South Central Region Office","6/25/1987","12/31/2050","True","True","35","Grass","37º38'43N / 37.645222","-121º11'16W / -121.187760",37.645222,-121.18776
+"75","Irvine","Irvine","Orange","Southern Region Office","10/7/1987","12/31/2050","True","True","410","Grass","33º41'18N / 33.688450","-117º43'16W / -117.721180",33.68845,-117.72118
+"77","Oakville","Napa","Napa","North Central Region Office","3/1/1989","12/31/2050","True","True","190","Grass","38º25'43N / 38.428475","-122º24'37W / -122.410210",38.428475,-122.41021
+"78","Pomona","Pomona","Los Angeles","Southern Region Office","3/14/1989","12/31/2050","True","True","730","Grass","34º3'24N / 34.056589","-117º48'47W / -117.813070",34.056589,-117.81307
+"80","Fresno State","Fresno","Fresno","South Central Region Office","10/3/1988","12/31/2050","True","True","339","Grass","36º49'15N / 36.820833","-119º44'32W / -119.742310",36.820833,-119.74231
+"83","Santa Rosa","Santa Rosa","Sonoma","North Central Region Office","1/1/1990","12/31/2050","True","True","80","Grass","38º24'13N / 38.403550","-122º48'0W / -122.799930",38.40355,-122.79993
+"84","Browns Valley","Marysville","Yuba","North Central Region Office","4/13/1989","12/31/2050","True","True","940","Grass","39º15'9N / 39.252561","-121º18'56W / -121.315670",39.252561,-121.31567
+"87","Meloland","El Centro","Imperial","Southern Region Office","12/12/1989","12/31/2050","True","True","-50","Grass","32º48'22N / 32.806183","-115º26'47W / -115.446260",32.806183,-115.44626
+"88","Cuyama","Cuyama","Santa Barbara","Southern Region Office","5/20/1989","12/31/2050","True","False","2290","Grass","34º56'33N / 34.942525","-119º40'26W / -119.6738",34.942525,-119.6738
+"90","Alturas","Alturas","Modoc","Northern Region Office","4/23/1989","12/31/2050","True","True","4405","Grass","41º26'18N / 41.438214","-120º28'49W / -120.480310",41.438214,-120.48031
+"91","Tulelake FS","Tulelake","Siskiyou","Northern Region Office","4/12/1989","12/31/2035","True","True","4035","Grass","41º57'32N / 41.958869","-121º28'21W / -121.472370",41.958869,-121.47237
+"99","Santa Monica","Santa Monica","Los Angeles","Southern Region Office","12/11/1992","5/8/2050","True","True","340","Grass","34º2'40N / 34.044311","-118º28'37W / -118.476890",34.044311,-118.47689
+"104","De Laveaga","Santa Cruz","Santa Cruz","South Central Region Office","9/28/1990","12/31/2050","True","True","300","Grass","36º59'51N / 36.997444","-121º59'48W / -121.996760",36.997444,-121.99676
+"105","Westlands","Tranquility","Fresno","South Central Region Office","4/17/1992","12/31/2050","True","True","191","Grass","36º38'3N / 36.634028","-120º22'55W / -120.381810",36.634028,-120.38181
+"106","Sanel Valley","Hopland","Mendocino","North Central Region Office","2/1/1991","7/27/2050","True","True","525","Grass","38º58'57N / 38.982581","-123º5'21W / -123.089280",38.982581,-123.08928
+"107","Santa Barbara","Santa Barbara","Santa Barbara","Southern Region Office","4/7/1993","12/31/2050","True","True","250","Grass","34º26'14N / 34.437353","-119º44'15W / -119.737420",34.437353,-119.73742
+"113","King City-Oasis Rd.","King City","Monterey","South Central Region Office","6/12/1993","12/31/2050","True","True","540","Grass","36º7'16N / 36.121083","-121º5'4W / -121.084570",36.121083,-121.08457
+"114","Arroyo Seco","Soledad","Monterey","South Central Region Office","6/18/1993","12/31/2050","True","True","235","Grass","36º20'50N / 36.347306","-121º17'29W / -121.291350",36.347306,-121.29135
+"117","Victorville","Victorville","San Bernardino","Southern Region Office","2/1/1994","12/31/2050","True","True","2890","Grass","34º28'33N / 34.475914","-117º15'49W / -117.263510",34.475914,-117.26351
+"124","Panoche","Firebaugh","Fresno","South Central Region Office","7/27/1995","12/31/2050","True","True","183","Grass","36º53'24N / 36.890056","-120º43'53W / -120.731410",36.890056,-120.73141
+"125","Arvin-Edison","Arvin","Kern","South Central Region Office","3/22/1995","12/31/2050","True","True","500","Grass","35º12'20N / 35.205583","-118º46'42W / -118.778410",35.205583,-118.77841
+"126","San Benito","Hollister","San Benito","South Central Region Office","6/9/1994","12/31/2050","True","True","340","Grass","36º51'17N / 36.854833","-121º21'46W / -121.362750",36.854833,-121.36275
+"129","Pajaro","Pajaro","Monterey","South Central Region Office","9/13/1995","12/31/2050","True","True","65","Grass","36º54'10N / 36.902778","-121º44'31W / -121.741930",36.902778,-121.74193
+"131","Fair Oaks","Fair Oaks","Sacramento","North Central Region Office","4/18/1997","12/31/2050","True","True","265","Grass","38º39'0N / 38.649964","-121º13'8W / -121.218870",38.649964,-121.21887
+"136","Oasis","Oasis/Indio","Riverside","Southern Region Office","1/7/1997","12/31/2050","True","True","12","Grass","33º31'25N / 33.523694","-116º9'21W / -116.155750",33.523694,-116.15575
+"140","Twitchell Island","Rio Vista","Sacramento","North Central Region Office","10/8/1997","12/31/2050","True","True","0","Grass","38º7'18N / 38.121739","-121º40'28W / -121.674455",38.121739,-121.674455
+"143","San Juan Valley","Hollister","San Benito","South Central Region Office","1/1/1998","12/31/2050","True","False","245","Grass","36º49'22N / 36.822861","-121º28'4W / -121.467870",36.822861,-121.46787
+"144","Petaluma East","Petaluma","Sonoma","North Central Region Office","8/25/1999","12/31/2050","True","True","97","Grass","38º15'59N / 38.266428","-122º36'59W / -122.616460",38.266428,-122.61646
+"146","Belridge","Lost Hills","Kern","South Central Region Office","10/9/1998","12/31/2050","True","True","410","Grass","35º30'21N / 35.505833","-119º41'28W / -119.691140",35.505833,-119.69114
+"147","Otay Lake","Chula Vista","San Diego","Southern Region Office","4/15/1999","12/31/2050","True","True","580","Grass","32º37'42N / 32.628208","-116º56'21W / -116.939280",32.628208,-116.93928
+"150","Miramar","La Jolla","San Diego","Southern Region Office","4/23/1999","12/31/2050","True","True","445","Grass","32º53'9N / 32.885847","-117º8'35W / -117.143140",32.885847,-117.14314
+"152","Camarillo","Camarillo","Ventura","Southern Region Office","1/21/2000","12/31/2050","True","True","130","Grass","34º13'10N / 34.219386","-118º59'33W / -118.992440",34.219386,-118.99244
+"153","Escondido SPV","Escondido","San Diego","Southern Region Office","2/1/1999","12/31/2050","True","True","390","Alfalfa","33º4'52N / 33.081050","-116º58'33W / -116.9757",33.08105,-116.9757
+"157","Point San Pedro","San Rafael","Marin","North Central Region Office","10/11/2002","12/31/2050","True","True","5","Grass","37º59'44N / 37.995478","-122º28'4W / -122.467656",37.995478,-122.467656
+"158","Bennett Valley","Santa Rosa","Sonoma","North Central Region Office","10/1/2000","12/31/2050","True","True","270","Grass","38º25'10N / 38.419439","-122º39'31W / -122.658720",38.419439,-122.65872
+"160","San Luis Obispo West","San Luis Obispo","San Luis Obispo","Southern Region Office","11/1/2000","12/31/2050","True","True","285","Grass","35º20'7N / 35.335261","-120º44'9W / -120.735880",35.335261,-120.73588
+"163","Atascadero","Atascadero","San Luis Obispo","Southern Region Office","11/21/2000","12/31/2050","True","True","885","Grass","35º28'21N / 35.472556","-120º38'53W / -120.648140",35.472556,-120.64814
+"165","Sisquoc","Santa Maria","Santa Barbara","Southern Region Office","4/26/2000","12/31/2050","True","True","536","Grass","34º50'31N / 34.841878","-120º12'46W / -120.212740",34.841878,-120.21274
+"170","Concord","Concord","Contra Costa","North Central Region Office","4/6/2001","12/31/2050","True","True","35","Grass","38º0'55N / 38.015372","-122º1'13W / -122.020280",38.015372,-122.02028
+"171","Union City","Union City","Alameda","North Central Region Office","2/5/2001","12/31/2050","True","True","16","Grass","37º35'56N / 37.598758","-122º3'12W / -122.053230",37.598758,-122.05323
+"173","Torrey Pines","La Jolla","San Diego","Southern Region Office","11/29/2000","12/31/2050","True","True","335","Grass","32º54'7N / 32.901867","-117º15'2W / -117.250460",32.901867,-117.25046
+"174","Long Beach","Long Beach","Los Angeles","Southern Region Office","9/22/2000","12/31/2050","True","True","17","Grass","33º47'55N / 33.798697","-118º5'41W / -118.094790",33.798697,-118.09479
+"178","Moraga","Moraga","Contra Costa","North Central Region Office","2/27/2002","12/31/2050","True","True","510","Grass","37º50'15N / 37.837614","-122º8'27W / -122.140740",37.837614,-122.14074
+"179","Winchester","Winchester","Riverside","Southern Region Office","2/7/2002","12/31/2050","True","True","1626","Grass","33º39'48N / 33.663325","-117º5'36W / -117.093380",33.663325,-117.09338
+"182","Delano","Delano","Tulare","South Central Region Office","3/21/2002","12/31/2050","True","True","300","Grass","35º49'59N / 35.8330","-119º15'21W / -119.255960",35.833,-119.25596
+"184","San Diego II","San Diego","San Diego","Southern Region Office","3/1/2002","12/31/2050","True","True","377","Grass","32º43'46N / 32.729578","-117º8'22W / -117.139340",32.729578,-117.13934
+"187","Black Point","Novato","Marin","North Central Region Office","6/1/2003","12/31/2050","True","True","1","Grass","38º5'27N / 38.090933","-122º31'36W / -122.5267",38.090933,-122.5267
+"191","Pleasanton","Pleasanton","Alameda","North Central Region Office","5/1/2004","12/31/2050","True","True","335","Grass","37º39'50N / 37.663969","-121º53'6W / -121.885030",37.663969,-121.88503
+"192","Lake Arrowhead","Lake Arrowhead","San Bernardino","Southern Region Office","3/20/2004","12/31/2050","True","True","5148","Grass","34º15'21N / 34.255942","-117º13'5W / -117.218140",34.255942,-117.21814
+"193","Pacific Grove","Pacific Grove","Monterey","South Central Region Office","10/26/2011","12/31/2050","True","True","50","Grass","36º38'0N / 36.633222","-121º56'5W / -121.934860",36.633222,-121.93486
+"194","Oakdale","Oakdale","Stanislaus","South Central Region Office","11/2/2004","12/31/2050","True","True","165","Grass","37º43'38N / 37.727194","-120º51'3W / -120.850860",37.727194,-120.85086
+"195","Auburn","Auburn","Placer","North Central Region Office","2/16/2005","12/31/2050","True","True","935","Grass","38º53'15N / 38.887603","-121º6'10W / -121.102910",38.887603,-121.10291
+"197","Palmdale","Palmdale","Los Angeles","Southern Region Office","4/6/2005","12/31/2050","True","True","2550","Alfalfa","34º36'54N / 34.614981","-118º1'57W / -118.032490",34.614981,-118.03249
+"199","Big Bear Lake","Big Bear Lake","San Bernardino","Southern Region Office","7/19/2005","12/31/2050","True","True","6910","Grass","34º14'15N / 34.237419","-116º51'57W / -116.865710",34.237419,-116.86571
+"200","Indio 2","Indio","Riverside","Southern Region Office","5/16/2006","12/31/2050","True","True","40","Grass","33º44'55N / 33.748586","-116º15'10W / -116.2529",33.748586,-116.2529
+"202","Nipomo","Nipomo","San Luis Obispo","Southern Region Office","6/27/2006","12/31/2050","True","True","255","Grass","35º1'42N / 35.028281","-120º33'36W / -120.560030",35.028281,-120.56003
+"204","Santa Clarita","Santa Clarita","Los Angeles","Southern Region Office","12/4/2006","12/31/2050","True","True","1410","Grass","34º25'35N / 34.426361","-118º31'3W / -118.517580",34.426361,-118.51758
+"205","Coalinga","Coalinga","Fresno","South Central Region Office","3/25/2010","12/31/2050","True","False","730","Grass","36º10'33N / 36.175833","-120º21'37W / -120.360270",36.175833,-120.36027
+"206","Denair II","Denair","Stanislaus","South Central Region Office","4/9/2009","12/31/2050","True","True","150","Grass","37º32'45N / 37.545869","-120º45'16W / -120.754530",37.545869,-120.75453
+"207","Borrego Springs","Borrego Springs","San Diego","Southern Region Office","1/4/2008","12/31/2050","True","True","578","Grass","33º16'6N / 33.268447","-116º21'54W / -116.365050",33.268447,-116.36505
+"208","La Quinta II","La Quinta","Riverside","Southern Region Office","2/6/2007","12/31/2050","True","True","36","Grass","33º40'41N / 33.678186","-116º16'23W / -116.272990",33.678186,-116.27299
+"209","Watsonville West II","Watsonville","Santa Cruz","South Central Region Office","6/13/2007","12/31/2050","True","True","240","Grass","36º54'47N / 36.913083","-121º49'25W / -121.823650",36.913083,-121.82365
+"210","Carmel","Carmel","Monterey","South Central Region Office","7/22/2008","12/31/2050","True","True","75","Grass","36º32'27N / 36.540889","-121º52'55W / -121.881960",36.540889,-121.88196
+"211","Gilroy","Gilroy","Santa Clara","North Central Region Office","9/1/2009","12/31/2050","True","False","185","Grass","37º0'54N / 37.015026","-121º32'13W / -121.537040",37.015026,-121.53704
+"212","Hastings Tract East","Dixon","Solano","North Central Region Office","10/20/2009","12/31/2050","True","True","7","Grass","38º16'41N / 38.278056","-121º44'28W / -121.741110",38.278056,-121.74111
+"213","El Cerrito","El Cerrito","Contra Costa","North Central Region Office","9/24/2013","12/31/2050","True","True","596","Grass","37º55'54N / 37.931539","-122º18'10W / -122.302714",37.931539,-122.302714
+"214","Salinas South II","Salinas","Monterey","South Central Region Office","5/17/2013","12/31/2050","True","True","153","Grass","36º37'32N / 36.625619","-121º32'16W / -121.537889",36.625619,-121.537889
+"215","Chatsworth","Chatsworth","Los Angeles","Southern Region Office","9/1/2011","12/31/2050","True","False","1536","Grass","34º17'29N / 34.291331","-118º34'12W / -118.570040",34.291331,-118.57004
+"216","Arleta","Arleta","Los Angeles","Southern Region Office","9/8/2011","12/31/2050","True","False","980","Grass","34º15'22N / 34.256111","-118º22'58W / -118.382780",34.256111,-118.38278
+"217","Moorpark","Moorpark","Ventura","Southern Region Office","7/3/2014","12/31/2050","True","True","718","Grass","34º16'9N / 34.269031","-118º50'58W / -118.849319",34.269031,-118.849319
+"218","Thermal South","Thermal","Riverside","Southern Region Office","1/30/2010","12/31/2050","True","True","-150","Grass","33º35'44N / 33.595694","-116º9'29W / -116.158110",33.595694,-116.15811
+"220","Palmdale Central","Palmdale","Los Angeles","Southern Region Office","3/23/2011","12/31/2050","True","True","2630","Grass","34º35'32N / 34.592222","-118º7'39W / -118.1275",34.592222,-118.1275
+"221","Cadiz Valley","Chambless","San Bernardino","Southern Region Office","11/1/2010","10/10/2050","True","False","155","Grass","34º30'49N / 34.513611","-115º30'38W / -115.510560",34.513611,-115.51056
+"222","Gerber South","Gerber","Tehama","Northern Region Office","8/13/2014","12/31/2050","True","True","246","Grass","40º2'24N / 40.040006","-122º9'16W / -122.154539",40.040006,-122.154539
+"224","Shasta College","Redding","Shasta","Northern Region Office","1/1/2013","12/31/2050","True","True","592","Grass","40º37'48N / 40.63","-122º18'36W / -122.31",40.63,-122.31
+"225","Scott Valley","Fort Jones","Siskiyou","Northern Region Office","4/1/2015","12/31/2050","True","True","2733","Grass","41º34'40N / 41.577778","-122º50'17W / -122.838125",41.577778,-122.838125
+"226","Woodland","Woodland","Yolo","North Central Region Office","5/12/2011","12/31/2050","True","True","82","Grass","38º40'22N / 38.672722","-121º48'42W / -121.811720",38.672722,-121.81172
+"227","Plymouth","Plymouth","Amador","North Central Region Office","11/1/2010","12/31/2050","True","True","1520","Grass","38º30'30N / 38.508333","-120º47'59W / -120.799720",38.508333,-120.79972
+"228","Diamond Springs","Diamond Springs","El Dorado","North Central Region Office","9/29/2010","12/31/2050","True","True","2050","Grass","38º38'10N / 38.636111","-120º47'35W / -120.793050",38.636111,-120.79305
+"229","Laguna Seca","Monterey","Monterey","South Central Region Office","1/1/2011","12/31/2050","True","True","320","Grass","36º34'12N / 36.570111","-121º47'11W / -121.7865",36.570111,-121.7865
+"236","Macdoel II","Macdoel","Siskiyou","Northern Region Office","4/16/2015","12/31/2050","True","True","4265","Grass","41º48'9N / 41.802476","-121º59'46W / -121.996159",41.802476,-121.996159
+"237","Temecula East III","Temecula","Riverside","Southern Region Office","11/1/2012","12/31/2050","True","True","1530","Grass","33º33'10N / 33.552810","-117º2'36W / -117.043302",33.55281,-117.043302
+"240","Perris - Menifee","Perris","Riverside","Southern Region Office","5/25/2013","12/31/2050","True","True","1421","Grass","33º45'36N / 33.76","-117º12'0W / -117.20",33.76,-117.2
+"241","San Clemente","San Clemente","Orange","Southern Region Office","7/28/2015","12/31/2050","True","True","224","Grass","33º27'45N / 33.4625","-117º35'10W / -117.586111",33.4625,-117.586111
+"242","Staten Island","Walnut Grove","San Joaquin","North Central Region Office","11/5/2015","12/31/2050","True","True","-10","Grass","38º11'33N / 38.192397","-121º30'37W / -121.510261",38.192397,-121.510261
+"243","Ryde","Walnut Grove","Sacramento","North Central Region Office","12/16/2015","12/31/2050","True","True","-10","Grass","38º14'59N / 38.249622","-121º33'20W / -121.555528",38.249622,-121.555528
+"244","Biggs","Biggs","Butte","Northern Region Office","6/18/2015","12/31/2050","True","True","72","Grass","39º23'12N / 39.386632","-121º50'7W / -121.835278",39.386632,-121.835278
+"245","Coto de Caza","Coto de Caza","Orange","Southern Region Office","10/7/2015","12/31/2050","True","True","846","Grass","33º37'18N / 33.621667","-117º35'7W / -117.585278",33.621667,-117.585278
+"247","Jersey Island","Oakley","Contra Costa","North Central Region Office","7/1/2016","12/31/2050","True","True","-12","Grass","38º2'0N / 38.033386","-121º42'4W / -121.701247",38.033386,-121.701247
+"248","Holt","Stockton","San Joaquin","North Central Region Office","7/1/2016","12/31/2050","True","True","-3","Grass","37º55'55N / 37.932072","-121º23'48W / -121.396661",37.932072,-121.396661
+"250","Williams","Williams","Colusa","Northern Region Office","8/9/2016","12/31/2050","True","True","69","Grass","39º12'38N / 39.210667","-122º10'8W / -122.168889",39.210667,-122.168889
+"251","Highland","Highland","San Bernardino","Southern Region Office","10/10/2016","12/31/2050","True","True","1275","Grass","34º6'43N / 34.112042","-117º11'9W / -117.1857",34.112042,-117.1857
+"252","Soledad II","Soledad","Monterey","South Central Region Office","9/3/2016","12/31/2050","True","True","214","Grass","36º27'24N / 36.456728","-121º20'40W / -121.344388",36.456728,-121.344388

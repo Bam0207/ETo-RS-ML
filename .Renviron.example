@@ -1,0 +1,17 @@
+# Copy this file to .Renviron in the repository root (next to ETo-RS-ML.Rproj),
+# then restart R. Never commit .Renviron. Paths may be absolute or relative to
+# the repository root. Leave a line out if you don't have that input.
+
+# 1a: folder of CIMIS daily station reports with published PM ETo (one CSV per station)
+CIMIS_STATEWIDE_PM_ETO_DIR=data/external/cimis_pm_eto_reports
+
+# 6a: folder of CIMIS daily-report downloads (precipitation and weather)
+CIMIS_DAILY_REPORTS_DIR=data/external/cimis_daily_reports
+
+# 2c-2f, 5g: folder holding the Liu et al. model (predicted_ET0.RData) and their July 2018 rasters
+LIU_MODEL_DIR=data/external/liu_model
+
+# 2f, 5g: folder of the 12 statewide predictor stacks from 2b (default shown)
+# LIU_STATEWIDE_PREDICTOR_DIR=data/external/gee_statewide_predictors
+# 5g only: alternatively, a zip of those stacks (read without unpacking everything)
+# LIU_STATEWIDE_PREDICTOR_ZIP=data/external/Liu_statewide_predictors.zip

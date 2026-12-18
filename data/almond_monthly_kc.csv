@@ -1,0 +1,13 @@
+month,month_name,kc,kc_source,assumption,source_url
+1,January,0.40,"FAO-56 Table 12, almonds without ground cover","FAO Paper 66 has no January value; FAO-56 single Kc initial-stage value used as a winter dormant-season convention.",https://www.fao.org/4/X0490E/x0490e0b.htm
+2,February,0.40,"FAO-56 Table 12, almonds without ground cover","FAO Paper 66 has no February value; FAO-56 single Kc initial-stage value used as a winter dormant-season convention.",https://www.fao.org/4/X0490E/x0490e0b.htm
+3,March,0.59,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+4,April,0.78,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+5,May,0.92,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+6,June,1.01,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+7,July,1.08,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+8,August,1.08,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+9,September,1.02,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+10,October,0.89,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+11,November,0.69,"FAO Paper 66 Table 1, Sanden 2007","Monthly mature-almond value.",https://www.fao.org/4/i2800e/i2800e.pdf
+12,December,0.40,"FAO-56 Table 12, almonds without ground cover","FAO Paper 66 has no December value; FAO-56 single Kc initial-stage value used as a winter dormant-season convention.",https://www.fao.org/4/X0490E/x0490e0b.htm
