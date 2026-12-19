@@ -1,0 +1,2 @@
+"n_pairs","mean_cimis_pm_eto_mm_day","mean_rsml_eto_mm_day","mbe_mm_day","mae_mm_day","rmse_mm_day","mape_percent","pbias_percent","pearson_r","r_squared"
+1284,3.85707437422129,4.12542272107987,0.268348346858575,0.71375749995772,0.9260307295522,22.2325421554357,6.9573028887407,0.886831214129594,0.78646960235457

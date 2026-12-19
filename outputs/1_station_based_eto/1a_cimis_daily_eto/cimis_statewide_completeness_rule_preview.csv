@@ -1,0 +1,140 @@
+"station_id","station_name","cimis_region","calendar_months_with_at_least_8_complete_years","would_meet_candidate_rule"
+"2","FivePoints","San Joaquin Valley",12,TRUE
+"5","Shafter","San Joaquin Valley",12,TRUE
+"6","Davis","Sacramento Valley",12,TRUE
+"7","Firebaugh/Telles","San Joaquin Valley",9,FALSE
+"13","Camino","Sierra Nevada Foothills",12,TRUE
+"15","Stratford","San Joaquin Valley",12,TRUE
+"35","Bishop","Owens Valley",12,TRUE
+"39","Parlier","San Joaquin Valley",12,TRUE
+"41","Calipatria/Mulberry","Imperial/Coachella Valley",12,TRUE
+"43","McArthur","Northeast Plateau",12,TRUE
+"44","U.C. Riverside","Los Angeles Basin",12,TRUE
+"47","Brentwood","San Francisco Bay",12,TRUE
+"52","San Luis Obispo","Central Coast Valleys",12,TRUE
+"64","Santa Ynez","Central Coast Valleys",12,TRUE
+"70","Manteca","San Joaquin Valley",12,TRUE
+"71","Modesto","San Joaquin Valley",12,TRUE
+"75","Irvine","South Coast Valleys",12,TRUE
+"77","Oakville","North Coast Valleys",12,TRUE
+"78","Pomona","Los Angeles Basin",12,TRUE
+"80","Fresno State","San Joaquin Valley",12,TRUE
+"83","Santa Rosa","North Coast Valleys",12,TRUE
+"84","Browns Valley","Sierra Nevada Foothills",12,TRUE
+"87","Meloland","Imperial/Coachella Valley",12,TRUE
+"88","Cuyama","Central Coast Valleys",12,TRUE
+"90","Alturas","Northeast Plateau",12,TRUE
+"91","Tulelake FS","Northeast Plateau",12,TRUE
+"99","Santa Monica","Los Angeles Basin",12,TRUE
+"103","Windsor","North Coast Valleys",9,FALSE
+"104","De Laveaga","Monterey Bay",12,TRUE
+"105","Westlands","San Joaquin Valley",12,TRUE
+"106","Sanel Valley","North Coast Valleys",12,TRUE
+"107","Santa Barbara","Central Coast Valleys",12,TRUE
+"113","King City-Oasis Rd.","Monterey Bay",12,TRUE
+"114","Arroyo Seco","Monterey Bay",12,TRUE
+"116","Salinas North","Monterey Bay",0,FALSE
+"117","Victorville","San Bernardino",12,TRUE
+"124","Panoche","San Joaquin Valley",12,TRUE
+"125","Arvin-Edison","San Joaquin Valley",12,TRUE
+"126","San Benito","Monterey Bay",12,TRUE
+"129","Pajaro","Monterey Bay",12,TRUE
+"131","Fair Oaks","Sacramento Valley",12,TRUE
+"135","Blythe NE","Imperial/Coachella Valley",0,FALSE
+"136","Oasis","Imperial/Coachella Valley",12,TRUE
+"139","Winters","Sacramento Valley",0,FALSE
+"140","Twitchell Island","San Francisco Bay",12,TRUE
+"143","San Juan Valley","Monterey Bay",12,TRUE
+"144","Petaluma East","North Coast Valleys",12,TRUE
+"146","Belridge","San Joaquin Valley",12,TRUE
+"147","Otay Lake","South Coast Valleys",12,TRUE
+"150","Miramar","South Coast Valleys",12,TRUE
+"151","Ripley","Imperial/Coachella Valley",0,FALSE
+"152","Camarillo","Central Coast Valleys",12,TRUE
+"153","Escondido SPV","South Coast Valleys",12,TRUE
+"157","Point San Pedro","San Francisco Bay",12,TRUE
+"158","Bennett Valley","North Coast Valleys",12,TRUE
+"159","Monrovia","Los Angeles Basin",0,FALSE
+"160","San Luis Obispo West","Central Coast Valleys",12,TRUE
+"163","Atascadero","Central Coast Valleys",12,TRUE
+"165","Sisquoc","Central Coast Valleys",12,TRUE
+"170","Concord","San Francisco Bay",12,TRUE
+"171","Union City","San Francisco Bay",12,TRUE
+"173","Torrey Pines","South Coast Valleys",12,TRUE
+"174","Long Beach","Los Angeles Basin",12,TRUE
+"178","Moraga","San Francisco Bay",12,TRUE
+"179","Winchester","South Coast Valleys",12,TRUE
+"181","Westmorland North","Imperial/Coachella Valley",0,FALSE
+"182","Delano","San Joaquin Valley",12,TRUE
+"183","Owens Lake North","Owens Valley",0,FALSE
+"184","San Diego II","South Coast Valleys",12,TRUE
+"187","Black Point","North Coast Valleys",12,TRUE
+"189","Owens Lake South","Owens Valley",0,FALSE
+"191","Pleasanton","San Francisco Bay",12,TRUE
+"192","Lake Arrowhead","San Bernardino Mountains",12,TRUE
+"193","Pacific Grove","Monterey Bay",12,TRUE
+"194","Oakdale","San Joaquin Valley",12,TRUE
+"195","Auburn","Sierra Nevada Foothills",12,TRUE
+"197","Palmdale","Mojave High Desert",12,TRUE
+"199","Big Bear Lake","San Bernardino Mountains",12,TRUE
+"200","Indio 2","Imperial/Coachella Valley",12,TRUE
+"202","Nipomo","Central Coast Valleys",12,TRUE
+"204","Santa Clarita","Los Angeles Basin",12,TRUE
+"205","Coalinga","San Joaquin Valley",12,TRUE
+"206","Denair II","San Joaquin Valley",12,TRUE
+"207","Borrego Springs","Imperial/Coachella Valley",12,TRUE
+"208","La Quinta II","Imperial/Coachella Valley",12,TRUE
+"209","Watsonville West II","Monterey Bay",12,TRUE
+"210","Carmel","Monterey Bay",12,TRUE
+"211","Gilroy","Monterey Bay",12,TRUE
+"212","Hastings Tract East","Sacramento Valley",12,TRUE
+"213","El Cerrito","San Francisco Bay",12,TRUE
+"214","Salinas South II","Monterey Bay",12,TRUE
+"215","Chatsworth","Los Angeles Basin",12,TRUE
+"216","Arleta","Los Angeles Basin",12,TRUE
+"217","Moorpark","Central Coast Valleys",12,TRUE
+"218","Thermal South","Imperial/Coachella Valley",12,TRUE
+"220","Palmdale Central","Mojave High Desert",12,TRUE
+"221","Cadiz Valley","Mojave High Desert",12,TRUE
+"222","Gerber South","Sacramento Valley",12,TRUE
+"223","North Hollywood","Los Angeles Basin",4,FALSE
+"224","Shasta College","Sacramento Valley",12,TRUE
+"225","Scott Valley","Northeast Plateau",12,TRUE
+"226","Woodland","Sacramento Valley",12,TRUE
+"227","Plymouth","Sierra Nevada Foothills",12,TRUE
+"228","Diamond Springs","Sierra Nevada Foothills",12,TRUE
+"229","Laguna Seca","Monterey Bay",12,TRUE
+"231","Lompoc","Central Coast Valleys",0,FALSE
+"232","Santa Maria II","Central Coast Valleys",0,FALSE
+"233","Joshua Tree","Mojave High Desert",0,FALSE
+"235","Verona","Sacramento Valley",0,FALSE
+"236","Macdoel II","Northeast Plateau",12,TRUE
+"237","Temecula East III","South Coast Valleys",12,TRUE
+"239","Hemet","South Coast Valleys",0,FALSE
+"240","Perris - Menifee","South Coast Valleys",12,TRUE
+"241","San Clemente","South Coast Valleys",12,TRUE
+"242","Staten Island","San Joaquin Valley",12,TRUE
+"243","Ryde","Sacramento Valley",12,TRUE
+"244","Biggs","Sacramento Valley",12,TRUE
+"245","Coto de Caza","South Coast Valleys",12,TRUE
+"246","Markleeville","Eastern Sierra Nevada",0,FALSE
+"247","Jersey Island","San Francisco Bay",12,TRUE
+"248","Holt","San Joaquin Valley",12,TRUE
+"250","Williams","Sacramento Valley",12,TRUE
+"251","Highland","Los Angeles Basin",12,TRUE
+"252","Soledad II","Monterey Bay",12,TRUE
+"253","Pescadero","San Francisco Bay",4,FALSE
+"254","Oakland Metro","San Francisco Bay",0,FALSE
+"256","Lancaster","Mojave High Desert",0,FALSE
+"257","Ridgecrest","Mojave High Desert",0,FALSE
+"258","Lemon Cove","San Joaquin Valley",0,FALSE
+"259","Ferndale Plain","North Coast Valleys",0,FALSE
+"260","Montague","Northeast Plateau",0,FALSE
+"261","Gazelle","Northeast Plateau",0,FALSE
+"262","Linden","San Joaquin Valley",0,FALSE
+"263","Smith River","North Coast Valleys",0,FALSE
+"264","Sierra Valley Center","Eastern Sierra Nevada",0,FALSE
+"265","Paso Robles","Central Coast Valleys",0,FALSE
+"266","Shandon","Central Coast Valleys",0,FALSE
+"267","Johnstonville","Northeast Plateau",0,FALSE
+"268","Nubieber","Northeast Plateau",0,FALSE

@@ -1,0 +1,8 @@
+"quantity","volume_m3","cell_area_treatment","acre_feet","acre_feet_whole","valid_cells","same_valid_cells_as_supported_mask","mean_cell_area_m2_in_mask"
+"RS-ML annual NIR (scenario total, 6c)",8655015774.94257,"terra::cellSize(template, unit = 'm')",7016735.46725469,7016735,47809,TRUE,1000001.84344083
+"Continuous station-based (EBK) annual NIR (scenario total, 6c)",9302353857.6868,"terra::cellSize(template, unit = 'm')",7541540.99073465,7541541,47809,TRUE,1000001.84344083
+"RS-ML minus station-based (scenario totals, 6c) [AUTHORITATIVE]",-647338082.74423,"terra::cellSize(template, unit = 'm')",-524805.523479965,-524806,47809,TRUE,1000001.84344083
+"RS-ML annual raster summed, terra::cellSize areas",8655015774.51903,"terra::cellSize(template, unit = 'm')",7016735.46691131,7016735,47809,TRUE,1000001.84344083
+"Station-based annual raster summed, terra::cellSize areas",9302353857.91872,"terra::cellSize(template, unit = 'm')",7541540.99092267,7541541,47809,TRUE,1000001.84344083
+"Difference raster summed, terra::cellSize areas",-647338082.691809,"terra::cellSize(template, unit = 'm')",-524805.523437466,-524806,47809,TRUE,1000001.84344083
+"Difference raster summed, nominal 1,000,000 m2 per cell",-647336617.896289,"1,000,000 m2 (nominal 1 km x 1 km)",-524804.335908414,-524804,47809,TRUE,1e+06

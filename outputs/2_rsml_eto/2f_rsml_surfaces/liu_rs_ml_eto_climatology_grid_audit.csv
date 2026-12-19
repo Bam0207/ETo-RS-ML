@@ -1,0 +1,13 @@
+"month","month_name","file","crs","ncol","nrow","xmin","xmax","ymin","ymax","min_years_per_pixel","max_years_per_pixel"
+1,"Jan","liu_rs_ml_eto_climatology_Jan_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+2,"Feb","liu_rs_ml_eto_climatology_Feb_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+3,"Mar","liu_rs_ml_eto_climatology_Mar_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+4,"Apr","liu_rs_ml_eto_climatology_Apr_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+5,"May","liu_rs_ml_eto_climatology_May_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+6,"Jun","liu_rs_ml_eto_climatology_Jun_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+7,"Jul","liu_rs_ml_eto_climatology_Jul_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+8,"Aug","liu_rs_ml_eto_climatology_Aug_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+9,"Sep","liu_rs_ml_eto_climatology_Sep_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+10,"Oct","liu_rs_ml_eto_climatology_Oct_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+11,"Nov","liu_rs_ml_eto_climatology_Nov_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11
+12,"Dec","liu_rs_ml_eto_climatology_Dec_2014_2024.tif","+proj=aea +lat_0=0 +lon_0=-120 +lat_1=34 +lat_2=40.5 +x_0=0 +y_0=-4000000 +datum=NAD83 +units=m +no_defs",922,1057,-381000,541000,-606000,451000,0,11

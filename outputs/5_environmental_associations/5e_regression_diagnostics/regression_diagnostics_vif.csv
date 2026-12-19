@@ -1,0 +1,11 @@
+"season","predictor","vif"
+"Cool season (Oct-Mar)","pct_low_sun_days",2.71276797836085
+"Cool season (Oct-Mar)","rh_min_pct",3.563279985088
+"Cool season (Oct-Mar)","wind_ms",1.10230177382097
+"Cool season (Oct-Mar)","temp_range_c",1.65462572168255
+"Cool season (Oct-Mar)","distance_to_coast_km",1.67142273595013
+"Warm season (Apr-Sep)","pct_low_sun_days",2.79358015801041
+"Warm season (Apr-Sep)","rh_min_pct",5.87514806801128
+"Warm season (Apr-Sep)","wind_ms",1.13039168192786
+"Warm season (Apr-Sep)","temp_range_c",3.55646449728358
+"Warm season (Apr-Sep)","distance_to_coast_km",2.17432380964426

@@ -1,0 +1,140 @@
+"station_id","station_name","cimis_region","first_reported_date","last_reported_date","days_in_2014_2024","valid_pm_eto_days","expected_days_while_reporting","coverage_while_reporting_percent","study_period_coverage_percent","quality_flagged_observations"
+"2","FivePoints","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,96
+"5","Shafter","San Joaquin Valley",2014-01-01,2024-12-31,4018,3817,4018,95,95,310
+"6","Davis","Sacramento Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,79
+"7","Firebaugh/Telles","San Joaquin Valley",2014-01-01,2024-12-31,4018,3101,4018,77.2,77.2,1040
+"13","Camino","Sierra Nevada Foothills",2014-01-01,2024-12-31,4018,4018,4018,100,100,107
+"15","Stratford","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,249
+"35","Bishop","Owens Valley",2014-01-01,2024-12-31,4018,4013,4018,99.9,99.9,304
+"39","Parlier","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,118
+"41","Calipatria/Mulberry","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,4009,4018,99.8,99.8,272
+"43","McArthur","Northeast Plateau",2014-01-01,2024-12-31,4018,4018,4018,100,100,73
+"44","U.C. Riverside","Los Angeles Basin",2014-01-01,2024-12-31,4018,4018,4018,100,100,99
+"47","Brentwood","San Francisco Bay",2014-01-01,2024-12-31,4018,4015,4018,99.9,99.9,456
+"52","San Luis Obispo","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,250
+"64","Santa Ynez","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,436
+"70","Manteca","San Joaquin Valley",2014-01-01,2024-12-31,4018,4017,4018,100,100,66
+"71","Modesto","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,171
+"75","Irvine","South Coast Valleys",2014-01-01,2024-12-31,4018,4017,4018,100,100,260
+"77","Oakville","North Coast Valleys",2014-01-01,2024-12-31,4017,4017,4018,100,100,277
+"78","Pomona","Los Angeles Basin",2014-01-01,2024-12-31,4018,4018,4018,100,100,255
+"80","Fresno State","San Joaquin Valley",2014-01-01,2024-12-31,4018,3982,4018,99.1,99.1,172
+"83","Santa Rosa","North Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,535
+"84","Browns Valley","Sierra Nevada Foothills",2014-01-01,2024-12-31,4018,4018,4018,100,100,61
+"87","Meloland","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,404
+"88","Cuyama","Central Coast Valleys",2014-01-01,2024-12-31,4018,3341,4018,83.2,83.2,872
+"90","Alturas","Northeast Plateau",2014-01-01,2024-12-31,4018,4018,4018,100,100,103
+"91","Tulelake FS","Northeast Plateau",2014-01-01,2024-12-31,4018,4018,4018,100,100,149
+"99","Santa Monica","Los Angeles Basin",2014-01-01,2024-12-31,4016,4016,4018,100,100,344
+"103","Windsor","North Coast Valleys",2014-01-01,2024-12-31,4018,2848,4018,70.9,70.9,1308
+"104","De Laveaga","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,365
+"105","Westlands","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,84
+"106","Sanel Valley","North Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,363
+"107","Santa Barbara","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,962
+"113","King City-Oasis Rd.","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,146
+"114","Arroyo Seco","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,129
+"116","Salinas North","Monterey Bay",2014-01-01,2024-12-31,4018,946,4018,23.5,23.5,3137
+"117","Victorville","San Bernardino",2014-01-01,2024-12-31,4018,4009,4018,99.8,99.8,202
+"124","Panoche","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,317
+"125","Arvin-Edison","San Joaquin Valley",2014-01-01,2024-12-31,4018,4017,4018,100,100,137
+"126","San Benito","Monterey Bay",2014-01-01,2024-12-31,4018,4017,4018,100,100,335
+"129","Pajaro","Monterey Bay",2014-01-01,2024-12-31,4018,3321,4018,82.7,82.7,862
+"131","Fair Oaks","Sacramento Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,213
+"135","Blythe NE","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,1394,4018,34.7,34.7,2657
+"136","Oasis","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,3759,4018,93.6,93.6,739
+"139","Winters","Sacramento Valley",2014-01-01,2024-12-31,4018,650,4018,16.2,16.2,3386
+"140","Twitchell Island","San Francisco Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,170
+"143","San Juan Valley","Monterey Bay",2014-01-01,2024-12-31,4018,3131,4018,77.9,77.9,1064
+"144","Petaluma East","North Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,309
+"146","Belridge","San Joaquin Valley",2014-01-01,2024-12-31,4018,4017,4018,100,100,337
+"147","Otay Lake","South Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,341
+"150","Miramar","South Coast Valleys",2014-01-01,2024-12-31,4018,4017,4018,100,100,1425
+"151","Ripley","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,0,4018,0,0,4018
+"152","Camarillo","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,446
+"153","Escondido SPV","South Coast Valleys",2014-01-01,2024-12-31,4016,4016,4018,100,100,1276
+"157","Point San Pedro","San Francisco Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,399
+"158","Bennett Valley","North Coast Valleys",2014-01-01,2024-12-31,4018,4017,4018,100,100,462
+"159","Monrovia","Los Angeles Basin",2014-01-01,2024-12-31,4018,1856,4018,46.2,46.2,2259
+"160","San Luis Obispo West","Central Coast Valleys",2014-01-01,2024-12-31,4018,4010,4018,99.8,99.8,650
+"163","Atascadero","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,444
+"165","Sisquoc","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,948
+"170","Concord","San Francisco Bay",2014-01-01,2024-12-31,4018,4015,4018,99.9,99.9,252
+"171","Union City","San Francisco Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,752
+"173","Torrey Pines","South Coast Valleys",2014-01-01,2024-12-31,4018,4014,4018,99.9,99.9,774
+"174","Long Beach","Los Angeles Basin",2014-01-01,2024-12-31,4018,4018,4018,100,100,1005
+"178","Moraga","San Francisco Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,412
+"179","Winchester","South Coast Valleys",2014-01-01,2024-12-31,4017,4017,4018,100,100,542
+"181","Westmorland North","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,0,4018,0,0,4018
+"182","Delano","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,114
+"183","Owens Lake North","Owens Valley",2014-01-01,2024-12-31,4018,0,4018,0,0,3975
+"184","San Diego II","South Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,977
+"187","Black Point","North Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,187
+"189","Owens Lake South","Owens Valley",2014-01-01,2024-12-31,4018,0,4018,0,0,4018
+"191","Pleasanton","San Francisco Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,170
+"192","Lake Arrowhead","San Bernardino Mountains",2014-01-01,2024-12-31,4018,4018,4018,100,100,316
+"193","Pacific Grove","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,216
+"194","Oakdale","San Joaquin Valley",2014-01-01,2024-12-31,4018,3997,4018,99.5,99.5,224
+"195","Auburn","Sierra Nevada Foothills",2014-01-01,2024-12-31,4018,4018,4018,100,100,244
+"197","Palmdale","Mojave High Desert",2014-01-01,2024-12-31,4018,4018,4018,100,100,357
+"199","Big Bear Lake","San Bernardino Mountains",2014-01-01,2024-12-31,4018,4018,4018,100,100,534
+"200","Indio 2","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,169
+"202","Nipomo","Central Coast Valleys",2014-01-01,2024-12-31,4018,4018,4018,100,100,1437
+"204","Santa Clarita","Los Angeles Basin",2014-01-01,2024-12-31,4018,4018,4018,100,100,105
+"205","Coalinga","San Joaquin Valley",2014-01-01,2024-12-31,4018,3318,4018,82.6,82.6,777
+"206","Denair II","San Joaquin Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,169
+"207","Borrego Springs","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,844
+"208","La Quinta II","Imperial/Coachella Valley",2014-01-01,2024-12-31,4018,4018,4018,100,100,495
+"209","Watsonville West II","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,327
+"210","Carmel","Monterey Bay",2014-01-01,2024-12-31,4018,4018,4018,100,100,382
+"211","Gilroy","Monterey Bay",2014-01-01,2024-12-31,4018,3121,4018,77.7,77.7,1052
+"212","Hastings Tract East","Sacramento Valley",2014-01-01,2024-12-31,4018,4013,4018,99.9,99.9,217
+"213","El Cerrito","San Francisco Bay",2014-01-01,2024-12-30,4016,4016,4017,100,100,373
+"214","Salinas South II","Monterey Bay",2014-01-01,2024-12-31,4017,4017,4018,100,100,262
+"215","Chatsworth","Los Angeles Basin",2014-01-01,2024-12-31,4017,4017,4018,100,100,262
+"216","Arleta","Los Angeles Basin",2014-01-01,2024-12-31,4018,3940,4018,98.1,98.1,690
+"217","Moorpark","Central Coast Valleys",2014-07-03,2024-12-31,3835,3835,3835,100,95.4,278
+"218","Thermal South","Imperial/Coachella Valley",2014-01-01,2024-12-31,4017,4017,4018,100,100,424
+"220","Palmdale Central","Mojave High Desert",2014-01-01,2024-12-31,4017,4017,4018,100,100,562
+"221","Cadiz Valley","Mojave High Desert",2014-01-01,2024-12-31,4017,3978,4018,99,99,505
+"222","Gerber South","Sacramento Valley",2014-08-13,2024-12-31,3793,3793,3794,100,94.4,133
+"223","North Hollywood","Los Angeles Basin",2014-12-31,2024-12-30,2724,2675,3653,73.2,66.6,646
+"224","Shasta College","Sacramento Valley",2014-01-01,2024-12-30,4015,3056,4017,76.1,76.1,1209
+"225","Scott Valley","Northeast Plateau",2015-04-19,2024-12-31,3544,3544,3545,100,88.2,80
+"226","Woodland","Sacramento Valley",2014-01-01,2024-12-31,4017,4014,4018,99.9,99.9,183
+"227","Plymouth","Sierra Nevada Foothills",2014-01-01,2024-12-31,4017,4017,4018,100,100,149
+"228","Diamond Springs","Sierra Nevada Foothills",2014-01-01,2024-12-31,4017,4017,4018,100,100,153
+"229","Laguna Seca","Monterey Bay",2014-01-01,2024-12-31,4017,4017,4018,100,100,573
+"231","Lompoc","Central Coast Valleys",2014-01-01,2024-12-31,4017,604,4018,15,15,3504
+"232","Santa Maria II","Central Coast Valleys",2014-01-01,2024-12-31,4017,981,4018,24.4,24.4,3151
+"233","Joshua Tree","Mojave High Desert",2014-01-01,2024-12-31,4017,0,4018,0,0,4017
+"235","Verona","Sacramento Valley",2014-01-01,2024-12-31,4017,0,4018,0,0,4017
+"236","Macdoel II","Northeast Plateau",2015-04-16,2024-12-31,3547,3547,3548,100,88.3,382
+"237","Temecula East III","South Coast Valleys",2014-01-01,2024-12-31,4017,4017,4018,100,100,347
+"239","Hemet","South Coast Valleys",2015-01-21,2024-12-31,3631,2396,3633,66,59.6,1570
+"240","Perris - Menifee","South Coast Valleys",2014-01-01,2024-12-31,4017,4017,4018,100,100,512
+"241","San Clemente","South Coast Valleys",2015-06-29,2024-12-31,3462,3459,3474,99.6,86.1,269
+"242","Staten Island","San Joaquin Valley",2015-11-05,2024-12-31,3344,3344,3345,100,83.2,90
+"243","Ryde","Sacramento Valley",2015-12-17,2024-12-31,3302,3302,3303,100,82.2,173
+"244","Biggs","Sacramento Valley",2015-06-18,2024-12-31,3484,3484,3485,100,86.7,193
+"245","Coto de Caza","South Coast Valleys",2015-10-07,2024-12-31,3373,3372,3374,99.9,83.9,355
+"246","Markleeville","Eastern Sierra Nevada",2014-07-03,2024-12-31,3809,2064,3835,53.8,51.4,1885
+"247","Jersey Island","San Francisco Bay",2016-07-01,2024-12-31,3105,3105,3106,100,77.3,295
+"248","Holt","San Joaquin Valley",2016-07-01,2024-12-30,3104,3104,3105,100,77.3,117
+"250","Williams","Sacramento Valley",2016-08-09,2024-12-31,3066,3066,3067,100,76.3,116
+"251","Highland","Los Angeles Basin",2016-10-10,2024-12-31,3004,3004,3005,100,74.8,176
+"252","Soledad II","Monterey Bay",2016-09-02,2024-12-31,3042,3042,3043,100,75.7,151
+"253","Pescadero","San Francisco Bay",2017-08-04,2024-12-30,2690,2685,2706,99.2,66.8,384
+"254","Oakland Metro","San Francisco Bay",2018-03-06,2024-12-30,2491,2491,2492,100,62,123
+"256","Lancaster","Mojave High Desert",2018-07-26,2024-12-31,2350,0,2351,0,0,2350
+"257","Ridgecrest","Mojave High Desert",2018-10-10,2024-12-31,2274,2077,2275,91.3,51.7,237
+"258","Lemon Cove","San Joaquin Valley",2018-11-16,2024-12-31,2237,2237,2238,100,55.7,30
+"259","Ferndale Plain","North Coast Valleys",2019-08-05,2024-12-30,1974,1974,1975,99.9,49.1,168
+"260","Montague","Northeast Plateau",2019-09-20,2024-12-31,1929,1929,1930,99.9,48,96
+"261","Gazelle","Northeast Plateau",2019-09-18,2024-12-31,1931,1931,1932,99.9,48.1,178
+"262","Linden","San Joaquin Valley",2019-12-31,2024-12-31,1771,1771,1828,96.9,44.1,41
+"263","Smith River","North Coast Valleys",2019-12-31,2024-12-30,1546,1546,1827,84.6,38.5,283
+"264","Sierra Valley Center","Eastern Sierra Nevada",2019-12-31,2024-12-31,1525,1525,1828,83.4,38,104
+"265","Paso Robles","Central Coast Valleys",2022-03-18,2024-12-31,1020,1020,1020,100,25.4,11
+"266","Shandon","Central Coast Valleys",2022-08-03,2024-12-31,882,882,882,100,22,19
+"267","Johnstonville","Northeast Plateau",2022-04-27,2024-12-31,980,980,980,100,24.4,60
+"268","Nubieber","Northeast Plateau",2023-11-22,2024-12-30,405,405,405,100,10.1,24

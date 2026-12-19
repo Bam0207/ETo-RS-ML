@@ -1,0 +1,2 @@
+"station_id","year","month","mean_pm_eto_mm_day","valid_daily_observations","exclusion_reason"
+"225",2023,12,0.385096774193548,31,"No RS-ML station-month prediction"

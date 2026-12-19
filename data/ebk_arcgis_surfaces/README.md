@@ -16,7 +16,7 @@ Twelve monthly surfaces of mean daily reference evapotranspiration, 2014–2024 
   - output surface type: prediction
 - **Extent:** ArcGIS limits the output to the rectangle around the input stations, so parts of California fall outside the surfaces (shown in grey in Figure 6).
 
-The settings come from the geoprocessing history stored with each raster. The January surface was rebuilt in ArcGIS Pro with these settings and matched the analyzed surface exactly. The January file keeps its original name (`..._test3`).
+The settings come from the geoprocessing history stored with each raster. The January surface was rebuilt in ArcGIS Pro with these settings and matched the analyzed surface exactly. The January file was exported as `cimis_ebk_eto_jan_2014_2024_test3.tif` and renamed for consistency with the other months; its band description still carries the original name.
 
 4c resamples these native rasters to the RS-ML grid (bilinear) before any comparison.
 

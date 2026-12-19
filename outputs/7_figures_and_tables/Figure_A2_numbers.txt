@@ -1,0 +1,9 @@
+stations in sweep: 107
+sweep jump yDate 349 -> 15: 0.848 mm/day
+sweep jump yDate 365 -> 1: 0.816 mm/day
+largest one-day change elsewhere: 0.122 mm/day at yDate 285.5
+station swap Dec inputs: Dec15 1.446, Jan15 2.291, share Jan15 higher 0.9991
+station swap Jan inputs: Dec15 1.470, Jan15 2.335, share Jan15 higher 1.0000
+statewide cells n = 25657; Jan-Dec as analyzed 0.737; same Dec15 yDate 0.016; same Jan15 yDate 0.026
+statewide LST Jan-Dec mean: day 0.50 C, night 0.04 C
+mean valid LST pixels per band: Dec 410183, Jan 410253 (diff 0.017%)

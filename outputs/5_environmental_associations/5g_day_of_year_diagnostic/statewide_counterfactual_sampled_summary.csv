@@ -1,0 +1,8 @@
+"quantity","mean_mm_day","n_sampled_cells"
+"December, own yDate (Dec 15)",1.25271710675764,25657
+"December, given Jan 15 yDate",1.96378868142676,25657
+"January, own yDate (Jan 15)",1.98948389719725,25657
+"January, given Dec 15 yDate",1.26915471173209,25657
+"Jan minus Dec, own yDates (as analyzed)",0.73676679043961,25657
+"Jan minus Dec, both given Dec 15 yDate",0.0164376049744487,25657
+"Jan minus Dec, both given Jan 15 yDate",0.0256952157704847,25657

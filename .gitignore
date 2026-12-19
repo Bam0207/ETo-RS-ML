@@ -37,3 +37,6 @@ outputs/6_net_irrigation_requirement/6c_almond_net_irrigation/monthly_nir/
 
 # Local setup files (not part of the release)
 _setup/
+
+# Run log (contains local paths; rewritten on every run)
+outputs/run_log.txt

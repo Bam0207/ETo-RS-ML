@@ -1,0 +1,4 @@
+"month","station_count","eto_field","x_field","y_field","missing_eto","duplicate_locations","eto_min_mm_day","eto_mean_mm_day","eto_max_mm_day","raster_ncol","raster_nrow","raster_resolution_x_m","raster_resolution_y_m","raster_xmin","raster_xmax","raster_ymin","raster_ymax","raster_valid_cells","raster_min_mm_day","raster_max_mm_day"
+"Jan",107,"PM_ETo_mm_day","x_ca_albers_m","y_ca_albers_m",0,0,0.714659498207885,1.58689518127263,2.92956598240469,922,1057,1000,1000,-381000,541000,-606000,451000,716925,0.73846423625946,2.83156943321228
+"Jul",107,"PM_ETo_mm_day","x_ca_albers_m","y_ca_albers_m",0,0,2.61746627565982,6.29292420976009,9.20060997067449,922,1057,1000,1000,-381000,541000,-606000,451000,716925,1.04665291309357,9.36672782897949
+"Oct",107,"PM_ETo_mm_day","x_ca_albers_m","y_ca_albers_m",0,0,2.20778885630499,3.42957863890668,5.09310967741935,922,1057,1000,1000,-381000,541000,-606000,451000,716925,2.33575439453125,5.05034637451172

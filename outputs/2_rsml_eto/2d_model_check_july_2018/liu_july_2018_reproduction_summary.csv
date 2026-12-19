@@ -1,0 +1,2 @@
+"month","day_of_year","compared_pixels","mean_bias_mm_day","mean_absolute_error_mm_day","rmse_mm_day","max_absolute_difference_mm_day"
+"2018-07",196,11126,1.65256069583419e-05,0.000342387890261569,0.00204972880789027,0.050716613302856

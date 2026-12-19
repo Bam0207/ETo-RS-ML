@@ -1,0 +1,13 @@
+"month","month_name","rsml_file","ebk_file","crs_matches","ncol","nrow","xmin","xmax","ymin","ymax"
+1,"Jan","liu_rs_ml_eto_climatology_Jan_2014_2024.tif","ebk_pm_eto_Jan.tif",TRUE,922,1057,-381000,541000,-606000,451000
+2,"Feb","liu_rs_ml_eto_climatology_Feb_2014_2024.tif","ebk_pm_eto_Feb.tif",TRUE,922,1057,-381000,541000,-606000,451000
+3,"Mar","liu_rs_ml_eto_climatology_Mar_2014_2024.tif","ebk_pm_eto_Mar.tif",TRUE,922,1057,-381000,541000,-606000,451000
+4,"Apr","liu_rs_ml_eto_climatology_Apr_2014_2024.tif","ebk_pm_eto_Apr.tif",TRUE,922,1057,-381000,541000,-606000,451000
+5,"May","liu_rs_ml_eto_climatology_May_2014_2024.tif","ebk_pm_eto_May.tif",TRUE,922,1057,-381000,541000,-606000,451000
+6,"Jun","liu_rs_ml_eto_climatology_Jun_2014_2024.tif","ebk_pm_eto_Jun.tif",TRUE,922,1057,-381000,541000,-606000,451000
+7,"Jul","liu_rs_ml_eto_climatology_Jul_2014_2024.tif","ebk_pm_eto_Jul.tif",TRUE,922,1057,-381000,541000,-606000,451000
+8,"Aug","liu_rs_ml_eto_climatology_Aug_2014_2024.tif","ebk_pm_eto_Aug.tif",TRUE,922,1057,-381000,541000,-606000,451000
+9,"Sep","liu_rs_ml_eto_climatology_Sep_2014_2024.tif","ebk_pm_eto_Sep.tif",TRUE,922,1057,-381000,541000,-606000,451000
+10,"Oct","liu_rs_ml_eto_climatology_Oct_2014_2024.tif","ebk_pm_eto_Oct.tif",TRUE,922,1057,-381000,541000,-606000,451000
+11,"Nov","liu_rs_ml_eto_climatology_Nov_2014_2024.tif","ebk_pm_eto_Nov.tif",TRUE,922,1057,-381000,541000,-606000,451000
+12,"Dec","liu_rs_ml_eto_climatology_Dec_2014_2024.tif","ebk_pm_eto_Dec.tif",TRUE,922,1057,-381000,541000,-606000,451000

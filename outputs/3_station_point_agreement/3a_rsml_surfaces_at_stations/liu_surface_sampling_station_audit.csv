@@ -1,0 +1,108 @@
+"station_id","station_name_official","n_surface_months","has_all_12_surface_months"
+"2","FivePoints",12,TRUE
+"5","Shafter",12,TRUE
+"6","Davis",12,TRUE
+"13","Camino",12,TRUE
+"15","Stratford",12,TRUE
+"35","Bishop",12,TRUE
+"39","Parlier",12,TRUE
+"41","Calipatria/Mulberry",12,TRUE
+"43","McArthur",12,TRUE
+"44","U.C. Riverside",12,TRUE
+"47","Brentwood",12,TRUE
+"52","San Luis Obispo",12,TRUE
+"64","Santa Ynez",12,TRUE
+"70","Manteca",12,TRUE
+"71","Modesto",12,TRUE
+"75","Irvine",12,TRUE
+"77","Oakville",12,TRUE
+"78","Pomona",12,TRUE
+"80","Fresno State",12,TRUE
+"83","Santa Rosa",12,TRUE
+"84","Browns Valley",12,TRUE
+"87","Meloland",12,TRUE
+"88","Cuyama",12,TRUE
+"90","Alturas",12,TRUE
+"91","Tulelake FS",12,TRUE
+"99","Santa Monica",12,TRUE
+"104","De Laveaga",12,TRUE
+"105","Westlands",12,TRUE
+"106","Sanel Valley",12,TRUE
+"107","Santa Barbara",12,TRUE
+"113","King City-Oasis Rd.",12,TRUE
+"114","Arroyo Seco",12,TRUE
+"117","Victorville",12,TRUE
+"124","Panoche",12,TRUE
+"125","Arvin-Edison",12,TRUE
+"126","San Benito",12,TRUE
+"129","Pajaro",12,TRUE
+"131","Fair Oaks",12,TRUE
+"136","Oasis",12,TRUE
+"140","Twitchell Island",12,TRUE
+"143","San Juan Valley",12,TRUE
+"144","Petaluma East",12,TRUE
+"146","Belridge",12,TRUE
+"147","Otay Lake",12,TRUE
+"150","Miramar",12,TRUE
+"152","Camarillo",12,TRUE
+"153","Escondido SPV",12,TRUE
+"157","Point San Pedro",12,TRUE
+"158","Bennett Valley",12,TRUE
+"160","San Luis Obispo West",12,TRUE
+"163","Atascadero",12,TRUE
+"165","Sisquoc",12,TRUE
+"170","Concord",12,TRUE
+"171","Union City",12,TRUE
+"173","Torrey Pines",12,TRUE
+"174","Long Beach",12,TRUE
+"178","Moraga",12,TRUE
+"179","Winchester",12,TRUE
+"182","Delano",12,TRUE
+"184","San Diego II",12,TRUE
+"187","Black Point",12,TRUE
+"191","Pleasanton",12,TRUE
+"192","Lake Arrowhead",12,TRUE
+"193","Pacific Grove",0,FALSE
+"194","Oakdale",12,TRUE
+"195","Auburn",12,TRUE
+"197","Palmdale",12,TRUE
+"199","Big Bear Lake",12,TRUE
+"200","Indio 2",12,TRUE
+"202","Nipomo",12,TRUE
+"204","Santa Clarita",12,TRUE
+"205","Coalinga",12,TRUE
+"206","Denair II",12,TRUE
+"207","Borrego Springs",12,TRUE
+"208","La Quinta II",12,TRUE
+"209","Watsonville West II",12,TRUE
+"210","Carmel",12,TRUE
+"211","Gilroy",12,TRUE
+"212","Hastings Tract East",12,TRUE
+"213","El Cerrito",12,TRUE
+"214","Salinas South II",12,TRUE
+"215","Chatsworth",12,TRUE
+"216","Arleta",12,TRUE
+"217","Moorpark",12,TRUE
+"218","Thermal South",12,TRUE
+"220","Palmdale Central",12,TRUE
+"221","Cadiz Valley",12,TRUE
+"222","Gerber South",12,TRUE
+"224","Shasta College",12,TRUE
+"225","Scott Valley",12,TRUE
+"226","Woodland",12,TRUE
+"227","Plymouth",12,TRUE
+"228","Diamond Springs",12,TRUE
+"229","Laguna Seca",12,TRUE
+"236","Macdoel II",12,TRUE
+"237","Temecula East III",12,TRUE
+"240","Perris - Menifee",12,TRUE
+"241","San Clemente",12,TRUE
+"242","Staten Island",12,TRUE
+"243","Ryde",12,TRUE
+"244","Biggs",12,TRUE
+"245","Coto de Caza",12,TRUE
+"247","Jersey Island",0,FALSE
+"248","Holt",12,TRUE
+"250","Williams",12,TRUE
+"251","Highland",12,TRUE
+"252","Soledad II",12,TRUE

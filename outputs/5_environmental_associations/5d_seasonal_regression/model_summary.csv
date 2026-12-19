@@ -1,0 +1,3 @@
+"season","n_stations","r_squared","adjusted_r_squared"
+"Warm season (Apr-Sep)",99,0.968087033365413,0.966371282471081
+"Cool season (Oct-Mar)",99,0.874769774330205,0.868036966498496

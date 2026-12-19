@@ -1,0 +1,2 @@
+"station_month_pairs","mean_bias_mm_day","mean_absolute_error_mm_day","rmse_mm_day","pearson_r","modis_gap_filled_station_months","unresolved_modis_station_months"
+1284,0.269347029764062,0.714616389526304,0.926550826866238,0.886750927367917,133,1

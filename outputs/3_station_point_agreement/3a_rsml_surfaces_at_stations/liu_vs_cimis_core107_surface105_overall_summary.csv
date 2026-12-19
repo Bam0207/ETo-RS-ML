@@ -1,0 +1,2 @@
+"comparison_type","candidate_core_stations","retained_surface_stations","excluded_stations_no_complete_surface","station_month_pairs","mean_bias_mm_day","mean_absolute_error_mm_day","rmse_mm_day","pearson_r","pbias_percent"
+"final statewide RS-ML raster sampled at exact CIMIS station pixel",107,105,2,1260,0.260757429296803,0.709985205261938,0.918236717707685,0.888478910178714,6.73617058700983
