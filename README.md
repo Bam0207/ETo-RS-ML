@@ -88,7 +88,7 @@ The Liu et al. model and the authors' own datasets are not redistributed. The RS
 
 Please cite this repository (version 1.0.0) as:
 
-> Murphy, B. (2026). *ETo-RS-ML: code and data for "Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25401250
+> Murphy, B. (2026). *Code and Data for "Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25401250
 
 The same details are in `CITATION.cff`. Please also cite Liu et al. (2024) for the RS-ML model:
 
