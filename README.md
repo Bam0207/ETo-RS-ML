@@ -96,4 +96,4 @@ The same details are in `CITATION.cff`. Please also cite Liu et al. (2024) for t
 
 Code: MIT License (`LICENSE`). The author's data, outputs and figures: CC BY 4.0 (`LICENSE-DATA.md`). Third-party data keep their original terms.
 
-Contact: Brooke Murphy, bmurph32@calpoly.edu
+Contact: Brooke Murphy, brooke.murphy0207@gmail.com
