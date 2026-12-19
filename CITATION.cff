@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite it as below."
 title: "ETo-RS-ML: code and data for 'Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration'"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25401250"
 license: MIT
 authors:
   - family-names: Murphy

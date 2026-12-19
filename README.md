@@ -1,5 +1,7 @@
 # ETo-RS-ML
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25401250.svg)](https://doi.org/10.5281/zenodo.25401250)
+
 Code and data for the thesis **"Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration"** (Brooke Murphy, California Polytechnic State University, San Luis Obispo).
 
 The study compares two sources of monthly reference evapotranspiration (ETo) across California for 2014–2024:
@@ -84,7 +86,11 @@ The Liu et al. model and the authors' own datasets are not redistributed. The RS
 
 ## Citation and license
 
-Please cite this repository as given in `CITATION.cff`, and cite Liu et al. (2024) for the RS-ML model:
+Please cite this repository (version 1.0.0) as:
+
+> Murphy, B. (2026). *ETo-RS-ML: code and data for "Analyzing the Spatiotemporal Transferability of a Remote-Sensing-Informed Machine Learning Model for Reference Evapotranspiration"* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25401250
+
+The same details are in `CITATION.cff`. Please also cite Liu et al. (2024) for the RS-ML model:
 
 > Liu, D., Wang, Z., Wang, L., Chen, J., Li, C., & Shi, Y. (2024). Improved remote sensing reference evapotranspiration estimation using simple satellite data and machine learning. *Science of the Total Environment*, 947, 174480. https://doi.org/10.1016/j.scitotenv.2024.174480
 
